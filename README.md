@@ -21,17 +21,18 @@ The dashboard helps users explore:
 + Source: U.S. Labor Statistics (sample dataset for analysis)
 
 + Fields Used:
-Year – Time period of statistics
 
-Industry – Type of sector (e.g., Natural Resources, Construction, etc.)
++ Year – Time period of statistics
 
-State – U.S. state name
++ Industry – Type of sector (e.g., Natural Resources, Construction, etc.)
 
-Establishments – Number of businesses in that sector
++ State – U.S. state name
 
-Employees – Number of workers employe
++ Establishments – Number of businesses in that sector
 
-Avg Annual Wage – Average salary in that industry
++ Employees – Number of workers employe
+
++ Avg Annual Wage – Average salary in that industry
 
 # ⚙️ Process & Methodology
 

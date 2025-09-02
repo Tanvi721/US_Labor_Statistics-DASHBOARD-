@@ -22,17 +22,17 @@ The dashboard helps users explore:
 
 + Fields Used:
 
-+ Year – Time period of statistics
+  Year – Time period of statistics
 
-+ Industry – Type of sector (e.g., Natural Resources, Construction, etc.)
+  Industry – Type of sector (e.g., Natural Resources, Construction, etc.)
 
-+ State – U.S. state name
+  State – U.S. state name
 
-+ Establishments – Number of businesses in that sector
+  Establishments – Number of businesses in that sector
 
-+ Employees – Number of workers employe
+  Employees – Number of workers employe
 
-+ Avg Annual Wage – Average salary in that industry
+  Avg Annual Wage – Average salary in that industry
 
 # ⚙️ Process & Methodology
 
